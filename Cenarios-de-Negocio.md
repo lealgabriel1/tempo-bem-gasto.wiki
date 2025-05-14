@@ -6,7 +6,7 @@ Esta seção descreve os **casos de uso principais** do sistema, assim como **es
 
 ## 🎯 Casos de Uso
 
-![Casos de Uso](https://github.com/GuilhermeGarcia384/LAB-ENG-SW/blob/main/assets/casos_de_uso.png?raw=true)
+![Casos de Uso](https://github.com/lealgabriel1/tempo-bem-gasto/blob/main/assets/casos_de_uso.png)
 
 - **Cadastrar ONG**
 - **Cadastrar voluntário**
