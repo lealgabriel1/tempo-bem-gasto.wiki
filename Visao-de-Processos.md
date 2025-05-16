@@ -1,7 +1,7 @@
 # 🧩 Diagramas de processos – Tempo Bem Gasto
 Essa sessão mostra os **diagramas de processos** são usados para representar como um sistema funciona ou como as partes dele interagem.O **diagrama de atividades** mostra o fluxo das ações, como um passo a passo do que acontece.O **diagrama de sequência** foca na ordem das interações entre os elementos ao longo do tempo, enquanto o **diagrama de comunicação** mostra como os elementos se relacionam e trocam mensagens, destacando a estrutura da colaboração, e não a ordem temporal.
 
-
+🧩 **Diagrama de Atividades**
 ![diagrama de atividade - voluntario se inscrevendo na plataforma](https://github.com/user-attachments/assets/768b37b2-e02b-43bd-ae20-b8b32da7b45a)
 
 ### **Fluxo de Cadastro de Voluntário – Descrição em Texto**
@@ -32,7 +32,7 @@ Essa sessão mostra os **diagramas de processos** são usados para representar c
      2. O voluntário corrige os dados.
      3. O voluntário tenta se cadastrar novamente.
 
-
+🧩 **Diagrama de Sequencia**
 ![diagSequencia2 0](https://github.com/user-attachments/assets/e61d3656-a3ec-42b1-80bd-40ee126015fc)
 
 ### **Fluxo de Inscrição**
@@ -76,12 +76,8 @@ Essa sessão mostra os **diagramas de processos** são usados para representar c
 
      * O voluntário é informado que a vaga foi preenchida.
 
+🧩 **Diagrama de Comunicação**
 ![image](https://github.com/user-attachments/assets/f4ac68ad-df65-410a-9f9c-5b3ff2f737de)
-
-
-
-### 🧩 **Diagrama de Comunicação – Interação entre Objetos**
-
 
 
 ### 🔄 **Interação entre os Objetos**
