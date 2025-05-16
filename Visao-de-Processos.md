@@ -56,7 +56,6 @@ Essa sessão mostra os **diagramas de processos** são usados para representar c
      * O app exibe: "Nova inscrição".
      * A ONG recebe a mensagem: "Inscrição confirmada".
 
----
 
 ### **Fluxo de Aprovação**
 
@@ -106,7 +105,6 @@ Essa sessão mostra os **diagramas de processos** são usados para representar c
   * `2.1.3.1`: Alerta ONG → **Notificação**
   * `2.1.3.2`: Notificação informa ONG: "nova inscrição"
 
----
 
 ### 📥 **ONG acessa pendências**
 
@@ -120,7 +118,6 @@ Essa sessão mostra os **diagramas de processos** são usados para representar c
     * `← 3.1.1.1`: retorna dados
   * `← 3.1.2`: retorna lista de pendentes
 
----
 
 ### ✅ **ONG aprova ou rejeita**
 
@@ -145,7 +142,6 @@ Essa sessão mostra os **diagramas de processos** são usados para representar c
 
     * `↑ 4.1.1.2.1`: "vaga preenchida"
 
----
 
 ### 🧠 **Resumo das Entidades e Papéis**
 
