@@ -1,7 +1,7 @@
 Nesta seção, é apresentada a **visão de desenvolvimento** do sistema, que descreve sua estrutura lógica e organização interna. Por meio dos diagramas de **componentes** e **pacotes**, é possível visualizar como as funcionalidades estão distribuídas entre módulos (APIs), suas interações com o banco de dados, e como essas funcionalidades são agrupadas de forma coesa segundo os domínios do sistema, facilitando a manutenção, escalabilidade e compreensão da arquitetura pelos desenvolvedores.
 
 
-### Visão Lógica: Diagrama de Componentes
+### Diagrama de Componentes
 
 ![image (3) componetes](https://github.com/user-attachments/assets/6e3b42f3-b2f0-41c1-bdf5-70150beeb084)
 
