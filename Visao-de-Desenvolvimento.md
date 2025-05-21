@@ -24,7 +24,7 @@ O diagrama de componentes a seguir apresenta uma visão lógica da estrutura do 
 
 
 
-### Visão de Organização Funcional: Diagrama de Pacotes
+### Diagrama de Pacotes
 ![image (3)pacotes](https://github.com/user-attachments/assets/b0527dbd-b599-4313-9345-c4711260d9f3)
 
 Este diagrama de pacotes apresenta uma **visão de alto nível da organização funcional** do sistema, agrupando as funcionalidades em pacotes coesos de acordo com seus domínios de atuação. Ele mostra como os diferentes tipos de **usuários** interagem com os módulos da aplicação.
